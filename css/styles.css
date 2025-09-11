@@ -1,0 +1,32 @@
+body {
+  background-color: #9a8c98;
+}
+img {
+    flex-wrap: wrap;
+    max-width: 30%;
+    height: auto;
+    margin: 1em;
+    border-radius: 0.5em;
+}
+
+header{
+    text-align: center;
+    margin: 1em;
+    padding: 1em;
+    background-color: aliceblue;
+    border-radius: 0.5em;
+}
+
+section {
+    background-color: aliceblue;
+    margin: 1em;
+    padding: 1em;
+    border-radius: 0.5em;
+}
+
+footer {
+    text-align: center;
+    padding: 1em;
+    margin: 0em, 1em, 1em, 1em;
+    background-color: rgb(136, 149, 160);
+}
