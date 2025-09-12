@@ -1,32 +1,164 @@
 body {
-  background-color: #9a8c98;
+    min-height: 100vh;
+    width: 100vw;
+    margin: 0;
+    background-color: #F2E9E4;
+    color: #22223B;
 }
+
+.libertinus-keyboard-regular {
+    font-family: "Libertinus Keyboard", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
 img {
-    flex-wrap: wrap;
-    max-width: 30%;
+    margin-top: 1em;
+    max-width: 50%;
     height: auto;
-    margin: 1em;
+    border-radius: 100em;
+    border: 1.5em solid #9A8C98;
+}
+
+header {
+    text-align: center;
     border-radius: 0.5em;
 }
 
-header{
-    text-align: center;
-    margin: 1em;
-    padding: 1em;
-    background-color: aliceblue;
-    border-radius: 0.5em;
+header h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+    margin: 0.2em 0;
+}
+
+header h2 {
+    font-family: "Bitcount Grid Double", system-ui;
+    font-size: 1em;
+    margin: 0;
 }
 
 section {
-    background-color: aliceblue;
-    margin: 1em;
+    font-family: "Inconsolata", monospace;
     padding: 1em;
-    border-radius: 0.5em;
+    margin-bottom: 0;
+}
+
+section p {
+    text-align: center;
+}
+
+h3 {
+    font-weight: 900;
+}
+
+.summary {
+    background-color: #C9ADA7;
+}
+
+.summary p {
+    text-indent: 1em;
+}
+
+.education {
+    background-color: #C9ADA7;
+}
+
+.education .edutxt {
+    white-space: pre-wrap;
+    text-align: center;
+}
+.skills {
+    background-color: #9A8C98;
+}
+
+.experience {
+    background-color: #4A4E69;
+    color: #F2E9E4;
+}
+
+.projects {
+    background-color: #4A4E69;
+    color: #F2E9E4;
+}
+
+button {
+    background-color: #F2E9E4;
+    color: #22223B;
+    border: #C9ADA7 solid 0.1em;
+    border-radius: 3em;
+    padding: 0.5em 1em;
+    margin: 0.5em;
+    cursor: pointer;
 }
 
 footer {
+    color: #F2E9E4;
     text-align: center;
     padding: 1em;
-    margin: 0em, 1em, 1em, 1em;
-    background-color: rgb(136, 149, 160);
+    margin: 0;
+    background-color: #22223B;
+}
+@media screen and (min-width: 700px) {
+    body {
+        background-color: #F2F2F7;
+    }
+    header {
+        flex-wrap: wrap;
+        display: flex;
+        text-align: left;
+        padding: 1em;
+    }
+    .top-left-corner {
+        flex: 1;
+        text-align: left;
+    }
+    .top-right-corner {
+        padding-top: 10em;
+        flex: 3;
+        text-align: right;
+    }
+    img {
+        border-radius: 1em;
+        max-width: 20em;
+        border: 0.5em solid #1D1B20;
+    }
+    header h1 {
+        font-size: 4em;
+        text-align: center;
+    }
+    header h2 {
+        font-size: 3em;
+        text-align: center;
+    }
+    header p {
+        font-size: 1.5em;
+        text-align: center;
+    }
+    .divider {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        justify-content: center;
+        align-items: stretch;
+    }
+    .divider > section {
+        flex: 1 1 calc(50% - 1em);
+        max-width: calc(50% - 1em);
+        box-sizing: border-box;
+    }
+    section {
+        width: 25em;
+        border-radius: 0.5em;
+        padding: 1em;
+        margin: 1em 0 0 0;
+        flex: 1 1 20em;
+        /* Allow sections to grow and shrink */
+        min-width: 0;
+        box-sizing: border-box;
+    }
+    .projects{
+        padding-bottom: 1em;
+    }
+    
 }
