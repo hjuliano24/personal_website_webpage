@@ -1,90 +1,164 @@
-body {
-    min-height: 100vh;
-    width: 100vw;
-    margin: 0;
-    background-color: #F2E9E4;
-    color: #22223B;
+body {  
+    background: linear-gradient(300deg,#c9ada7,#b9aff7,#5b509f,#f1e9d3);
+    background-size: 240% 240%;
+    animation: gradient-animation 12s ease infinite;
 }
 
+/*gradient animation*/
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/*This is for font*/
 .libertinus-keyboard-regular {
     font-family: "Libertinus Keyboard", system-ui;
     font-weight: 400;
     font-style: normal;
 }
 
-a {
-    color: #22223B;
-    text-decoration: none;
-}
+/*Hover on links*/
 a:hover {
     color: #F2E9E4;
     background-color: #22223B;
     text-decoration: none;
 }
 
-img {
-    margin-top: 1em;
-    max-width: 50%;
-    height: auto;
-    border-radius: 100em;
-    border: 1.5em solid #C9ADA7;
+/*Nav bar*/
+nav {
+    font-family: "inconsolata", monospace;
+    text-align: center;
+    padding: 1em;
+    margin: 0;
 }
 
-header {
+.navbar-custom  {
+    background-color: #22223B;
+}
+
+.navbar-toggler {
+    background-color: #F2E9E4;
+    color: #F2E9E4;
+    opacity: 100%;
+}
+
+.nav-item a {
+    color: #F2E9E4;
+}
+
+/*Container for each sections*/
+.container {
+    border-radius: 16px;
+    box-shadow: 0 5px 24px rgba(0, 60, 116, 0.07);
+    width: 90%;
+    max-width: 700px;
+    background-color: #F2E9E4;
+    padding:1em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+/*Header design*/
+#header {
     text-align: center;
-    border-radius: 0.5em;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#profilePic {
+    padding: 1em;
+    justify-content: left;
+}
+
+img {
+    height: 11em;
+    border-radius: 16px;
+    box-shadow: 0 5px 24px #22223B;
+}
+
+.Info {
+    padding: 2em;
+    justify-content: right;
+    text-align: center;
 }
 
 header h1 {
     font-family: "Montserrat", sans-serif;
     font-weight: 700;
     font-size: 2em;
-    margin: 0.2em 0;
 }
 
 header h2 {
     font-family: "Bitcount Grid Double", system-ui;
-    font-size: 1em;
-    margin: 0;
+    font-size: 2em;
 }
 
-section {
+.Info ul {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    list-style-type: none;
+}
+
+.Info ul li {
+    padding: 1rem;
+}
+
+/*Font for the sections except Header*/
+div section {
     font-family: "Inconsolata", monospace;
-    padding: 1em;
-    margin-bottom: 0;
 }
 
 h3 {
     font-weight: 900;
+    text-align: center;
 }
 
-.summary {
+/*SSection Design*/
+
+
+#summary p {
+    text-indent: 1em; /* Indents the first line of text */
+    width: 70%; /* Sets the width of the paragraph block */
+    margin-left: auto; /* Centers the block horizontally */
+    margin-right: auto; /* Centers the block horizontally */
+    text-align: left; /* Aligns the text within the block to the left */
+}
+
+#education {
     background-color: #C9ADA7;
 }
-
-.summary p {
-    text-indent: 1em;
-}
-
-.education {
-    background-color: #C9ADA7;
-}
-
-.education .edutxt {
+#education .edutxt {
     white-space: pre-wrap;
     text-align: center;
 }
-.skills {
+
+/*Skills design*/
+#skills {
     background-color: #9A8C98;
 }
 
-.experience {
-    background-color: #4A4E69;
-    color: #F2E9E4;
+#skills ul {
+    padding-left: 2em;
 }
 
-.projects {
+#experience {
     background-color: #4A4E69;
+    color: #F2E9E4;
+    padding: 2em;
+}
+
+#projects {
+    background-color: #22223B;
     color: #F2E9E4;
 }
 
@@ -98,6 +172,8 @@ button {
     cursor: pointer;
     font-weight: 700;
 }
+/*Rearrange css*/
+
 
 footer {
     font-family: "inconsolata", monospace;
@@ -107,64 +183,20 @@ footer {
     margin: 0;
     background-color: #22223B;
 }
-@media screen and (min-width: 700px) {
-    body {
-        background-color: #F2F2F7;
-    }
-    header {
-        flex-wrap: wrap;
-        display: flex;
-        text-align: left;
-        padding: 1em;
-    }
-    .top-left-corner {
-        flex: 1;
-        text-align: left;
-    }
-    .top-right-corner {
-        flex: 3;
-        text-align: right;
-        align-self: center;
-    }
-    img {
-        max-width: 20em;
-        border: 0.5em solid #22223B;
-    }
-    header h1 {
-        font-size: 4em;
-        text-align: center;
-    }
-    header h2 {
-        font-size: 3em;
-        text-align: center;
-    }
-    header p {
-        font-size: 1.5em;
-        text-align: center;
-    }
-    .divider {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1em;
-        justify-content: center;
-        align-items: stretch;
-    }
-    .divider > section {
-        flex: 1 1 calc(50% - 1em);
-        max-width: calc(50% - 1em);
-        box-sizing: border-box;
-    }
-    section {
-        width: 25em;
-        border-radius: 0.5em;
-        padding: 1em;
-        margin: 1em 0 0 0;
-        flex: 1 1 20em;
-        min-width: 0;
-        box-sizing: border-box;
-    }
-    .projects{
-        margin: 1em;
-    }
-    
+/*Create a phone design*/
+@media only screen and (max-width: 600px) {
+
+  #header {
+    flex-direction: column;
+  }
+  .container {
+    border-radius: 0%;
+  }
+  .Info ul {
+    justify-content: center;
+    flex-direction: column;
+    padding: 0%;
+    margin: 0%;
+}
+
 }
